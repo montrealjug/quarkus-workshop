@@ -22,6 +22,7 @@ And for the pdf target/generated-docs :
 * workshop.pdf - workshop steps
 
 Happy coding !!!
+This is a test from Montreal Java User Group
 
 
 

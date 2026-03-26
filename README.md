@@ -23,6 +23,7 @@ And for the pdf target/generated-docs :
 
 Happy coding !!!
 This is a test from Montreal Java User Group
+-Correction 1 -JBD
 
 
 
